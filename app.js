@@ -12,7 +12,11 @@ function saveProducts(p){localStorage.setItem(KEY_PRODUCTS,JSON.stringify(p))}
 function getSales(){return JSON.parse(localStorage.getItem(KEY_SALES)||'[]')}
 function saveSales(s){localStorage.setItem(KEY_SALES,JSON.stringify(s))}
 function rupiah(n){return new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n)||0)}
-function productImage(x){return 'assets/'+(x.image||({'Sepak Bola':'soccer-ball.jpg','Basket':'basketball.jpg','Badminton':'badminton-racket.jpg','Fitness':'dumbbell.jpg','Lari':'running-shoes.jpg','Aksesoris':'badminton-racket.jpg'}[x.category]||'soccer-ball.jpg'))}
+
+function productImage(x) {
+  return x.image || 'soccer-ball.jpg';
+}
+
 function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function toast(msg){const el=document.getElementById('toast');if(!el)return;el.textContent=msg;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2600)}
 function renderDashboard(){
