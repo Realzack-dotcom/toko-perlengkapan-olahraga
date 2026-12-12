@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPORTZONE | Dashboard</title><link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="index.html"><span class="brand-icon">S</span><span>SPORT<span class="accent">ZONE</span><small>SPORTS STORE MANAGEMENT</small></span></a>
+  <div class="nav-label">MENU UTAMA</div>
+  <a class="nav active" href="index.html">▦ <span>Dashboard</span></a>
+  <a class="nav" href="produk.html">▣ <span>Data Produk</span></a>
+  <a class="nav" href="transaksi.html">↗ <span>Transaksi & Laporan</span></a>
+  <div class="sidebar-bottom"><div class="user"><div class="avatar">MZ</div><div><b>Muhsin Zaky</b><small>Administrator</small></div></div><small class="muted">UAS PEMROGRAMAN WEB 1 · ABSEN 21</small></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><span class="eyebrow">SENIN, 12 DESEMBER 2026</span><h2>Dashboard</h2></div><div class="top-actions"><span class="status-dot">● Sistem aktif</span><div class="avatar">MZ</div></div></header>
+<section class="welcome"><div><span class="eyebrow light">SPORTZONE MANAGEMENT SYSTEM</span><h1>Kelola toko olahraga<br>lebih mudah.</h1><p>Pantau produk, stok, dan penjualan dalam satu dashboard.</p><a class="btn btn-white" href="produk.html">Kelola produk <b>→</b></a></div><div class="welcome-art"><div class="orb orb1"></div><div class="orb orb2"></div><div class="ball">⚽</div><div class="welcome-tag">PLAY YOUR<br><b>BEST GAME.</b></div></div></section>
+<section class="stats">
+ <article class="stat-card"><div class="stat-top"><span>Total Produk</span><span class="stat-icon blue">▣</span></div><strong id="totalProducts">0</strong><small>Jenis perlengkapan</small></article>
+ <article class="stat-card"><div class="stat-top"><span>Total Stok</span><span class="stat-icon green">▤</span></div><strong id="totalStock">0</strong><small>Unit tersedia</small></article>
+ <article class="stat-card"><div class="stat-top"><span>Transaksi</span><span class="stat-icon orange">↗</span></div><strong id="totalTransactions">0</strong><small>Transaksi tersimpan</small></article>
+ <article class="stat-card"><div class="stat-top"><span>Total Penjualan</span><span class="stat-icon purple">Rp</span></div><strong id="totalSales">Rp0</strong><small>Akumulasi penjualan</small></article>
+</section>
+<section class="content-grid">
+ <article class="panel"><div class="panel-head"><div><h3>Produk Terbaru</h3><p>Ringkasan produk di toko</p></div><a href="produk.html" class="text-link">Lihat semua →</a></div><div class="table-wrap"><table><thead><tr><th>PRODUK</th><th>KATEGORI</th><th>HARGA</th><th>STOK</th></tr></thead><tbody id="latestProducts"></tbody></table></div></article>
+ <article class="panel quick-panel"><div class="panel-head"><div><h3>Akses Cepat</h3><p>Aktivitas pengelolaan toko</p></div></div><a class="quick-link" href="produk.html"><span class="quick-icon blue">＋</span><span><b>Tambah Produk</b><small>Masukkan produk baru</small></span><i>→</i></a><a class="quick-link" href="transaksi.html"><span class="quick-icon orange">↗</span><span><b>Catat Penjualan</b><small>Buat transaksi baru</small></span><i>→</i></a><a class="quick-link" href="transaksi.html#laporan"><span class="quick-icon green">▥</span><span><b>Lihat Laporan</b><small>Pantau hasil penjualan</small></span><i>→</i></a></article>
+</section>
+<footer>© 2026 SPORTZONE · Website UAS Pemrograman Web 1 · Absen 21</footer>
+</main><script src="app.js"></script><script>renderDashboard();</script>
+</body></html>
